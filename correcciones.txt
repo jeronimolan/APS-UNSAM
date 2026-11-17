@@ -41,3 +41,12 @@ Correcciones de las TSs
       ecuaciones están escritas con etiquetas html. Tuve que ir al GitHub para verlo, ahí lo renderiza bien, pero 
       guarda!
     * Al segundo filtro le falta un poco más de claridad en el desarrollo.
+
+* TS7: Filtros Digitales
+    * Falta un poco más de trabajo al punto b. Por ejemplo, no queda justificado el uso de 40 dB de atenuación. 
+      Considerando lo que plantean en ese punto, por qué no 60 dB?
+    * Hubiese estado bueno que en los gráficos de las señales ECG el eje temporal esté en unidades de segundos o 
+      milisegundos. 
+    * En el eje vertical de algunos gráficos de señal ECG, la etiqueta es incorrecta. Amplitud es para los valores 
+      extremos en todo caso. 
+    * Algunos errores de edición. 
